@@ -1,0 +1,33 @@
+{
+    "id": "cv-system-1",
+    "name": "CV SYSTEM",
+    "folder": "cv-system-1",
+    "category": "Web Development",
+    "status": "Completed",
+    "tags": [
+        "Python",
+        "FastAPI",
+        "Docker",
+        "Linux"
+    ],
+    "link": "",
+    "description": "",
+    "images": [
+        "projects/cv-system-1/images/1.webp",
+        "projects/cv-system-1/images/2.webp",
+        "projects/cv-system-1/images/3.webp",
+        "projects/cv-system-1/images/4.webp"
+    ],
+    "cover": "projects/cv-system-1/images/1.webp",
+    "item_type": "project",
+    "is_for_sale": false,
+    "price": "$49",
+    "is_negotiable": false,
+    "license": "Full Source Code",
+    "is_starred": false,
+    "features": [
+        "Full Source Code Included",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}

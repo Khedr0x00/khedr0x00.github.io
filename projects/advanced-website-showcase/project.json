@@ -1,0 +1,30 @@
+{
+    "id": "advanced-website-showcase",
+    "name": "Advanced Website Showcase",
+    "folder": "advanced-website-showcase",
+    "category": "Web Development",
+    "status": "Completed",
+    "tags": [
+        "PHP",
+        "SQLITE"
+    ],
+    "link": "",
+    "description": "",
+    "images": [
+        "projects/advanced-website-showcase/images/1.webp",
+        "projects/advanced-website-showcase/images/2.webp",
+        "projects/advanced-website-showcase/images/3.webp"
+    ],
+    "cover": "projects/advanced-website-showcase/images/1.webp",
+    "item_type": "project",
+    "is_for_sale": false,
+    "price": "$49",
+    "is_negotiable": false,
+    "license": "Full Source Code",
+    "is_starred": false,
+    "features": [
+        "Full Source Code Included",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}

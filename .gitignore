@@ -1,0 +1,19 @@
+*.zip
+**/*.zip
+* - Copy.*
+*- Copy.*
+gui.py
+*.py
+control.php
+*.php
+README.md
+*.md
+.git
+.github_pat
+*.pat
+.gh_config*
+projects/.github_pat
+projects/.temp_pasted
+__pycache__
+*.pyc
+.env*

@@ -1,0 +1,28 @@
+{
+    "id": "linux-finder-project",
+    "name": "Linux Finder",
+    "folder": "linux-finder-project",
+    "category": "IT Solutions",
+    "status": "Completed",
+    "tags": [
+        "Python",
+        "Linux"
+    ],
+    "link": "",
+    "description": "",
+    "images": [
+        "projects/linux-finder-project/images/1.webp"
+    ],
+    "cover": "projects/linux-finder-project/images/1.webp",
+    "item_type": "project",
+    "is_for_sale": false,
+    "price": "$49",
+    "is_negotiable": false,
+    "license": "Full Source Code",
+    "is_starred": false,
+    "features": [
+        "Full Source Code Included",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}

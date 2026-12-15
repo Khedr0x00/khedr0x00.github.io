@@ -1,0 +1,29 @@
+{
+    "id": "images-notes-app",
+    "name": "images notes app",
+    "folder": "images-notes-app",
+    "category": "Desktop Development",
+    "status": "Completed",
+    "tags": [
+        "Python",
+        "gui"
+    ],
+    "link": "",
+    "description": "",
+    "images": [
+        "projects/images-notes-app/images/1.webp",
+        "projects/images-notes-app/images/2.webp"
+    ],
+    "cover": "projects/images-notes-app/images/1.webp",
+    "item_type": "project",
+    "is_for_sale": false,
+    "price": "$49",
+    "is_negotiable": false,
+    "license": "Full Source Code",
+    "is_starred": false,
+    "features": [
+        "Full Source Code Included",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}

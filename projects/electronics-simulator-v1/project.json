@@ -1,0 +1,31 @@
+{
+    "id": "electronics-simulator-v1",
+    "name": "ELECTRONICS SIMULATOR V1",
+    "folder": "electronics-simulator-v1",
+    "category": "Desktop Development",
+    "status": "Completed",
+    "tags": [
+        "Node Js",
+        "Electron"
+    ],
+    "link": "https://www.youtube.com/watch?v=iMiMIgYjZg0",
+    "description": "",
+    "images": [
+        "projects/electronics-simulator-v1/images/1.webp",
+        "projects/electronics-simulator-v1/images/2.webp",
+        "projects/electronics-simulator-v1/images/3.webp"
+    ],
+    "cover": "projects/electronics-simulator-v1/images/1.webp",
+    "item_type": "software",
+    "is_for_sale": true,
+    "price": "$5",
+    "is_negotiable": true,
+    "license": "Full Source Code",
+    "is_starred": true,
+    "features": [
+        "Desktop app",
+        "MONTH OR LIFE TIME",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}

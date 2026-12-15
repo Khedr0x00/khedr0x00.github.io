@@ -1,0 +1,878 @@
+[
+    {
+        "id": "linux-finder-project",
+        "name": "Linux Finder",
+        "folder": "linux-finder-project",
+        "category": "IT Solutions",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "Linux"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/linux-finder-project/images/1.webp"
+        ],
+        "cover": "projects/linux-finder-project/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "movies-php-project",
+        "name": "movies + Dashboard",
+        "folder": "movies-php-project",
+        "category": "Web Development",
+        "status": "Completed",
+        "tags": [
+            "php",
+            "sqlite",
+            "crud"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/movies-php-project/images/1.webp"
+        ],
+        "cover": "projects/movies-php-project/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "websites-manger",
+        "name": "Websites Manger",
+        "folder": "websites-manger",
+        "category": "Web Development",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "Flask"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/websites-manger/images/1.webp",
+            "projects/websites-manger/images/2.webp",
+            "projects/websites-manger/images/3.webp",
+            "projects/websites-manger/images/4.webp",
+            "projects/websites-manger/images/5.webp",
+            "projects/websites-manger/images/6.webp",
+            "projects/websites-manger/images/7.webp"
+        ],
+        "cover": "projects/websites-manger/images/1.webp",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "telegram-osint-hub",
+        "name": "Telegram Osint Hub",
+        "folder": "telegram-osint-hub",
+        "category": "Cyber Security",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "FastApi",
+            "Docker",
+            "Linux"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/telegram-osint-hub/images/1.webp",
+            "projects/telegram-osint-hub/images/2.webp",
+            "projects/telegram-osint-hub/images/3.webp",
+            "projects/telegram-osint-hub/images/4.webp"
+        ],
+        "cover": "projects/telegram-osint-hub/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": true,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "website-osint-hub",
+        "name": "Website Osint Hub",
+        "folder": "website-osint-hub",
+        "category": "Cyber Security",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "FastApi",
+            "Docker",
+            "Linux"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/website-osint-hub/images/1.webp",
+            "projects/website-osint-hub/images/2.webp"
+        ],
+        "cover": "projects/website-osint-hub/images/1.webp",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ],
+        "is_starred": true
+    },
+    {
+        "id": "hosts-manger",
+        "name": "Hosts Manger",
+        "folder": "hosts-manger",
+        "category": "IT Solutions",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "FastApi",
+            "Docker",
+            "Linux"
+        ],
+        "link": "",
+        "description": "",
+        "images": [],
+        "cover": "projects/demo/cover.svg",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "linux-proccess-manger",
+        "name": "Linux Proccess Manger",
+        "folder": "linux-proccess-manger",
+        "category": "IT Solutions",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "FastApi",
+            "Docker",
+            "Linux"
+        ],
+        "link": "",
+        "description": "",
+        "images": [],
+        "cover": "projects/demo/cover.svg",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "easy-excel",
+        "name": "easy excel",
+        "folder": "easy-excel",
+        "category": "Data Entry",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "windows"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/easy-excel/images/1.webp",
+            "projects/easy-excel/images/2.webp"
+        ],
+        "cover": "projects/easy-excel/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "html-manger",
+        "name": "html manger",
+        "folder": "html-manger",
+        "category": "Desktop Development",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "FastApi",
+            "Docker",
+            "Linux"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/html-manger/images/1.webp",
+            "projects/html-manger/images/2.webp",
+            "projects/html-manger/images/3.webp",
+            "projects/html-manger/images/4.webp"
+        ],
+        "cover": "projects/html-manger/images/1.webp",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "pdf-manger",
+        "name": "pdf manger",
+        "folder": "pdf-manger",
+        "category": "Desktop Development",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "FastApi",
+            "Docker",
+            "Linux"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/pdf-manger/images/1.webp",
+            "projects/pdf-manger/images/2.webp"
+        ],
+        "cover": "projects/pdf-manger/images/1.webp",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "sticky-google-chrome-profiles-manger",
+        "name": "sticky google chrome profiles manger",
+        "folder": "sticky-google-chrome-profiles-manger",
+        "category": "Desktop Development",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "FastApi",
+            "Docker",
+            "Linux"
+        ],
+        "link": "",
+        "description": "",
+        "images": [],
+        "cover": "projects/demo/cover.svg",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "drone-strike-simulator",
+        "name": "Drone Strike Simulator",
+        "folder": "drone-strike-simulator",
+        "category": "Game Development",
+        "status": "Completed",
+        "tags": [
+            "python",
+            "three js",
+            "blender"
+        ],
+        "link": "",
+        "description": "",
+        "images": [],
+        "cover": "projects/demo/cover.svg",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "cyber-system",
+        "name": "Cyber System",
+        "folder": "cyber-system",
+        "category": "Cyber Security",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "FastApi",
+            "Docker",
+            "Linux"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/cyber-system/images/1.webp",
+            "projects/cyber-system/images/2.webp",
+            "projects/cyber-system/images/3.webp",
+            "projects/cyber-system/images/4.webp"
+        ],
+        "cover": "projects/cyber-system/images/1.webp",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "sticky-note",
+        "name": "Sticky Note",
+        "folder": "sticky-note",
+        "category": "Desktop Development",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "FastApi",
+            "Docker",
+            "Linux"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/sticky-note/images/1.webp",
+            "projects/sticky-note/images/2.webp",
+            "projects/sticky-note/images/3.webp",
+            "projects/sticky-note/images/4.webp"
+        ],
+        "cover": "projects/sticky-note/images/1.webp",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "cyber-tools",
+        "name": "cyber tools",
+        "folder": "cyber-tools",
+        "category": "Cyber Security",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "FastApi",
+            "Docker",
+            "Linux"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/cyber-tools/images/1.webp",
+            "projects/cyber-tools/images/2.webp",
+            "projects/cyber-tools/images/3.webp",
+            "projects/cyber-tools/images/4.webp",
+            "projects/cyber-tools/images/5.webp",
+            "projects/cyber-tools/images/6.webp",
+            "projects/cyber-tools/images/7.webp",
+            "projects/cyber-tools/images/8.webp",
+            "projects/cyber-tools/images/9.webp",
+            "projects/cyber-tools/images/10.webp",
+            "projects/cyber-tools/images/11.webp",
+            "projects/cyber-tools/images/12.webp",
+            "projects/cyber-tools/images/13.webp",
+            "projects/cyber-tools/images/14.webp",
+            "projects/cyber-tools/images/15.webp",
+            "projects/cyber-tools/images/16.webp",
+            "projects/cyber-tools/images/17.webp",
+            "projects/cyber-tools/images/18.webp"
+        ],
+        "cover": "projects/cyber-tools/images/1.webp",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ],
+        "is_starred": true
+    },
+    {
+        "id": "license-system",
+        "name": "license system",
+        "folder": "license-system",
+        "category": "Desktop Development",
+        "status": "Completed",
+        "tags": [
+            "node js",
+            "electron"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/license-system/images/1.webp",
+            "projects/license-system/images/2.webp"
+        ],
+        "cover": "projects/license-system/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "sarhne-website-dashboard",
+        "name": "Sarhne Website + Dashboard",
+        "folder": "sarhne-website-dashboard",
+        "category": "Web Development",
+        "status": "Completed",
+        "tags": [
+            "php",
+            "sqlite"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/sarhne-website-dashboard/images/1.webp",
+            "projects/sarhne-website-dashboard/images/2.webp",
+            "projects/sarhne-website-dashboard/images/3.webp",
+            "projects/sarhne-website-dashboard/images/4.webp",
+            "projects/sarhne-website-dashboard/images/5.webp",
+            "projects/sarhne-website-dashboard/images/6.webp"
+        ],
+        "cover": "projects/sarhne-website-dashboard/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "the-encoder-system",
+        "name": "THE ENCODER SYSTEM",
+        "folder": "the-encoder-system",
+        "category": "Cyber Security",
+        "status": "Completed",
+        "tags": [
+            "php"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/the-encoder-system/images/1.webp",
+            "projects/the-encoder-system/images/2.webp"
+        ],
+        "cover": "projects/the-encoder-system/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "natiga-system",
+        "name": "Natiga System",
+        "folder": "natiga-system",
+        "category": "Web Development",
+        "status": "Completed",
+        "tags": [
+            "php"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/natiga-system/images/1.webp"
+        ],
+        "cover": "projects/natiga-system/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "cv-system-1",
+        "name": "CV SYSTEM",
+        "folder": "cv-system-1",
+        "category": "Web Development",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "FastAPI",
+            "Docker",
+            "Linux"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/cv-system-1/images/1.webp",
+            "projects/cv-system-1/images/2.webp",
+            "projects/cv-system-1/images/3.webp",
+            "projects/cv-system-1/images/4.webp"
+        ],
+        "cover": "projects/cv-system-1/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "images-notes-app",
+        "name": "images notes app",
+        "folder": "images-notes-app",
+        "category": "Desktop Development",
+        "status": "Completed",
+        "tags": [
+            "Python",
+            "gui"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/images-notes-app/images/1.webp",
+            "projects/images-notes-app/images/2.webp"
+        ],
+        "cover": "projects/images-notes-app/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "electronics-simulator-v1",
+        "name": "ELECTRONICS SIMULATOR V1",
+        "folder": "electronics-simulator-v1",
+        "category": "Desktop Development",
+        "status": "Completed",
+        "tags": [
+            "Node Js",
+            "Electron"
+        ],
+        "link": "https://www.youtube.com/watch?v=iMiMIgYjZg0",
+        "description": "",
+        "images": [
+            "projects/electronics-simulator-v1/images/1.webp",
+            "projects/electronics-simulator-v1/images/2.webp",
+            "projects/electronics-simulator-v1/images/3.webp"
+        ],
+        "cover": "projects/electronics-simulator-v1/images/1.webp",
+        "item_type": "software",
+        "is_for_sale": true,
+        "price": "$5",
+        "is_negotiable": true,
+        "license": "Full Source Code",
+        "is_starred": true,
+        "features": [
+            "Desktop app",
+            "MONTH OR LIFE TIME",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "bomberman-game-multiplayer",
+        "name": "BomberMan Game (MULTIPLAYER)",
+        "folder": "bomberman-game-multiplayer",
+        "category": "Game Development",
+        "status": "Completed",
+        "tags": [
+            "c++"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/bomberman-game-multiplayer/images/1.webp",
+            "projects/bomberman-game-multiplayer/images/2.webp"
+        ],
+        "cover": "projects/bomberman-game-multiplayer/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "advanced-website-showcase",
+        "name": "Advanced Website Showcase",
+        "folder": "advanced-website-showcase",
+        "category": "Web Development",
+        "status": "Completed",
+        "tags": [
+            "PHP",
+            "SQLITE"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/advanced-website-showcase/images/1.webp",
+            "projects/advanced-website-showcase/images/2.webp",
+            "projects/advanced-website-showcase/images/3.webp"
+        ],
+        "cover": "projects/advanced-website-showcase/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "cybersecurity-cve-intelligence-showcase",
+        "name": "Cybersecurity CVE Intelligence Showcase",
+        "folder": "cybersecurity-cve-intelligence-showcase",
+        "category": "Web Development",
+        "status": "Completed",
+        "tags": [
+            "PHP",
+            "SQLITE"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/cybersecurity-cve-intelligence-showcase/images/1.webp",
+            "projects/cybersecurity-cve-intelligence-showcase/images/2.webp"
+        ],
+        "cover": "projects/cybersecurity-cve-intelligence-showcase/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "open-source-repositories-showcase",
+        "name": "Open Source Repositories Showcase",
+        "folder": "open-source-repositories-showcase",
+        "category": "Web Development",
+        "status": "Completed",
+        "tags": [
+            "PHP",
+            "SQLITE"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/open-source-repositories-showcase/images/1.webp",
+            "projects/open-source-repositories-showcase/images/2.webp",
+            "projects/open-source-repositories-showcase/images/3.webp"
+        ],
+        "cover": "projects/open-source-repositories-showcase/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "washroom-sink",
+        "name": "washroom sink",
+        "folder": "washroom-sink",
+        "category": "3D",
+        "status": "Completed",
+        "tags": [
+            "blender",
+            "3d coat"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/washroom-sink/images/1.webp",
+            "projects/washroom-sink/images/2.webp",
+            "projects/washroom-sink/images/3.webp",
+            "projects/washroom-sink/images/4.webp",
+            "projects/washroom-sink/images/5.webp",
+            "projects/washroom-sink/images/6.webp"
+        ],
+        "cover": "projects/washroom-sink/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "office-table",
+        "name": "Office Table",
+        "folder": "office-table",
+        "category": "3D",
+        "status": "Completed",
+        "tags": [
+            "blender",
+            "3d coat"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/office-table/images/1.webp",
+            "projects/office-table/images/2.webp",
+            "projects/office-table/images/3.webp",
+            "projects/office-table/images/4.webp"
+        ],
+        "cover": "projects/office-table/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    },
+    {
+        "id": "croissant",
+        "name": "croissant",
+        "folder": "croissant",
+        "category": "3D",
+        "status": "Completed",
+        "tags": [
+            "blender",
+            "3d coat"
+        ],
+        "link": "",
+        "description": "",
+        "images": [
+            "projects/croissant/images/1.webp",
+            "projects/croissant/images/2.webp",
+            "projects/croissant/images/3.webp",
+            "projects/croissant/images/4.webp"
+        ],
+        "cover": "projects/croissant/images/1.webp",
+        "item_type": "project",
+        "is_for_sale": false,
+        "price": "$49",
+        "is_negotiable": false,
+        "license": "Full Source Code",
+        "is_starred": false,
+        "features": [
+            "Full Source Code Included",
+            "Lifetime Updates & Technical Support",
+            "Complete Setup Documentation"
+        ]
+    }
+]

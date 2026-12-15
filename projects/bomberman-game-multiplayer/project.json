@@ -1,0 +1,28 @@
+{
+    "id": "bomberman-game-multiplayer",
+    "name": "BomberMan Game (MULTIPLAYER)",
+    "folder": "bomberman-game-multiplayer",
+    "category": "Game Development",
+    "status": "Completed",
+    "tags": [
+        "c++"
+    ],
+    "link": "",
+    "description": "",
+    "images": [
+        "projects/bomberman-game-multiplayer/images/1.webp",
+        "projects/bomberman-game-multiplayer/images/2.webp"
+    ],
+    "cover": "projects/bomberman-game-multiplayer/images/1.webp",
+    "item_type": "project",
+    "is_for_sale": false,
+    "price": "$49",
+    "is_negotiable": false,
+    "license": "Full Source Code",
+    "is_starred": false,
+    "features": [
+        "Full Source Code Included",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}

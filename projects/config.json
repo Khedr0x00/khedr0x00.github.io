@@ -1,0 +1,31 @@
+{
+    "profile_image": "projects/profile.webp",
+    "about_title": "Developer & Cybersecurity Analyst",
+    "about_lead": "Working across software development, IT infrastructure, cybersecurity, and 3D design. Focused on building practical, secure, and reliable solutions.",
+    "about_status_badge": "Available for Hire & Audits",
+    "about_chips": "Full-Stack Dev, IT Infrastructure, Cybersecurity Specialist",
+    "social_links": {
+        "telegram": "https://t.me/khedr0x00",
+        "whatsapp": "https://wa.me/201020742447",
+        "instagram": "https://instagram.com/khedr0x00",
+        "facebook": "https://facebook.com/khedr0x00",
+        "twitter": "https://twitter.com/khedr0x00",
+        "tiktok": "https://tiktok.com/khedr0x00"
+    },
+    "youtube_channels": [
+        {
+            "title": "Khedr 3d",
+            "url": "https://www.youtube.com/@KHEDR-3D"
+        },
+        {
+            "title": "Khedr Systems",
+            "url": "https://www.youtube.com/@khedrsystems"
+        }
+    ],
+    "github_accounts": [
+        {
+            "title": "khedr0x00",
+            "url": "https://github.com/khedr0x00"
+        }
+    ]
+}

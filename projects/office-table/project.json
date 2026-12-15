@@ -1,0 +1,31 @@
+{
+    "id": "office-table",
+    "name": "Office Table",
+    "folder": "office-table",
+    "category": "3D",
+    "status": "Completed",
+    "tags": [
+        "blender",
+        "3d coat"
+    ],
+    "link": "",
+    "description": "",
+    "images": [
+        "projects/office-table/images/1.webp",
+        "projects/office-table/images/2.webp",
+        "projects/office-table/images/3.webp",
+        "projects/office-table/images/4.webp"
+    ],
+    "cover": "projects/office-table/images/1.webp",
+    "item_type": "project",
+    "is_for_sale": false,
+    "price": "$49",
+    "is_negotiable": false,
+    "license": "Full Source Code",
+    "is_starred": false,
+    "features": [
+        "Full Source Code Included",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}

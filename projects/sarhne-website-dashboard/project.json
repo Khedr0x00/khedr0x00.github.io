@@ -1,0 +1,33 @@
+{
+    "id": "sarhne-website-dashboard",
+    "name": "Sarhne Website + Dashboard",
+    "folder": "sarhne-website-dashboard",
+    "category": "Web Development",
+    "status": "Completed",
+    "tags": [
+        "php",
+        "sqlite"
+    ],
+    "link": "",
+    "description": "",
+    "images": [
+        "projects/sarhne-website-dashboard/images/1.webp",
+        "projects/sarhne-website-dashboard/images/2.webp",
+        "projects/sarhne-website-dashboard/images/3.webp",
+        "projects/sarhne-website-dashboard/images/4.webp",
+        "projects/sarhne-website-dashboard/images/5.webp",
+        "projects/sarhne-website-dashboard/images/6.webp"
+    ],
+    "cover": "projects/sarhne-website-dashboard/images/1.webp",
+    "item_type": "project",
+    "is_for_sale": false,
+    "price": "$49",
+    "is_negotiable": false,
+    "license": "Full Source Code",
+    "is_starred": false,
+    "features": [
+        "Full Source Code Included",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}

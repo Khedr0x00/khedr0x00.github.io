@@ -1,0 +1,29 @@
+{
+    "id": "easy-excel",
+    "name": "easy excel",
+    "folder": "easy-excel",
+    "category": "Data Entry",
+    "status": "Completed",
+    "tags": [
+        "Python",
+        "windows"
+    ],
+    "link": "",
+    "description": "",
+    "images": [
+        "projects/easy-excel/images/1.webp",
+        "projects/easy-excel/images/2.webp"
+    ],
+    "cover": "projects/easy-excel/images/1.webp",
+    "item_type": "project",
+    "is_for_sale": false,
+    "price": "$49",
+    "is_negotiable": false,
+    "license": "Full Source Code",
+    "is_starred": false,
+    "features": [
+        "Full Source Code Included",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}

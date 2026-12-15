@@ -1,0 +1,27 @@
+{
+    "id": "natiga-system",
+    "name": "Natiga System",
+    "folder": "natiga-system",
+    "category": "Web Development",
+    "status": "Completed",
+    "tags": [
+        "php"
+    ],
+    "link": "",
+    "description": "",
+    "images": [
+        "projects/natiga-system/images/1.webp"
+    ],
+    "cover": "projects/natiga-system/images/1.webp",
+    "item_type": "project",
+    "is_for_sale": false,
+    "price": "$49",
+    "is_negotiable": false,
+    "license": "Full Source Code",
+    "is_starred": false,
+    "features": [
+        "Full Source Code Included",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}

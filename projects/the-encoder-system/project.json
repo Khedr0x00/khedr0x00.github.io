@@ -1,0 +1,28 @@
+{
+    "id": "the-encoder-system",
+    "name": "THE ENCODER SYSTEM",
+    "folder": "the-encoder-system",
+    "category": "Cyber Security",
+    "status": "Completed",
+    "tags": [
+        "php"
+    ],
+    "link": "",
+    "description": "",
+    "images": [
+        "projects/the-encoder-system/images/1.webp",
+        "projects/the-encoder-system/images/2.webp"
+    ],
+    "cover": "projects/the-encoder-system/images/1.webp",
+    "item_type": "project",
+    "is_for_sale": false,
+    "price": "$49",
+    "is_negotiable": false,
+    "license": "Full Source Code",
+    "is_starred": false,
+    "features": [
+        "Full Source Code Included",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}

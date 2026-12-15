@@ -1,0 +1,33 @@
+{
+    "id": "washroom-sink",
+    "name": "washroom sink",
+    "folder": "washroom-sink",
+    "category": "3D",
+    "status": "Completed",
+    "tags": [
+        "blender",
+        "3d coat"
+    ],
+    "link": "",
+    "description": "",
+    "images": [
+        "projects/washroom-sink/images/1.webp",
+        "projects/washroom-sink/images/2.webp",
+        "projects/washroom-sink/images/3.webp",
+        "projects/washroom-sink/images/4.webp",
+        "projects/washroom-sink/images/5.webp",
+        "projects/washroom-sink/images/6.webp"
+    ],
+    "cover": "projects/washroom-sink/images/1.webp",
+    "item_type": "project",
+    "is_for_sale": false,
+    "price": "$49",
+    "is_negotiable": false,
+    "license": "Full Source Code",
+    "is_starred": false,
+    "features": [
+        "Full Source Code Included",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}

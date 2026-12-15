@@ -1,0 +1,27 @@
+{
+    "id": "drone-strike-simulator",
+    "name": "Drone Strike Simulator",
+    "folder": "drone-strike-simulator",
+    "category": "Game Development",
+    "status": "Completed",
+    "tags": [
+        "python",
+        "three js",
+        "blender"
+    ],
+    "link": "",
+    "description": "",
+    "images": [],
+    "cover": "projects/demo/cover.svg",
+    "item_type": "project",
+    "is_for_sale": false,
+    "price": "$49",
+    "is_negotiable": false,
+    "license": "Full Source Code",
+    "is_starred": false,
+    "features": [
+        "Full Source Code Included",
+        "Lifetime Updates & Technical Support",
+        "Complete Setup Documentation"
+    ]
+}
